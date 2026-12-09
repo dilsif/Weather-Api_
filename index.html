@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🌤 Weather Dashboard</h1>
+            <button id="themeBtn">🌙 Dark</button>
+        </header>
+
+        <form id="searchForm">
+            <input type="text" id="cityInput" placeholder="Enter city name..." autocomplete="off">
+            <button type="submit" id="searchBtn">Search</button>
+            <div id="suggestions"></div>
+        </form>
+
+        <div id="loading" class="loading" hidden>
+            <div class="spinner"></div>
+            Loading weather...
+        </div>
+
+        <div id="errorMsg" class="error" hidden></div>
+
+        <section id="weatherSection" hidden>
+
+            <div class="weather-card">
+                <div id="weatherCard"></div>
+                <button id="favoriteBtn">♡ Add to Favorites</button>
+            </div>
+
+            <h2>5-Day Forecast</h2>
+            <div id="forecastList" class="forecast-list"></div>
+
+        </section>
+
+        <section class="favorites-section">
+            <h2>⭐ Favorite Cities</h2>
+            <div id="favoritesList"></div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
